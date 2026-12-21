@@ -15,6 +15,9 @@ GRANT REPLICATION SLAVE ON *.* TO 'me_monitor'@'10.10.10.50';
 GRANT SELECT ON performance_schema.* TO 'me_monitor'@'10.10.10.50'; => bỏ không chạy
 GRANT SELECT ON information_schema.* TO 'me_monitor'@'10.10.10.50';
 GRANT SHOW DATABASES ON *.* TO 'me_monitor'@'10.10.10.50';
+
+
+GRANT SELECT,SHOW DATABASES,REPLICATION CLIENT,REPLICATION SLAVE ON *.* TO '<user>'@'<host>';
 FLUSH PRIVILEGES;
 ```
 
