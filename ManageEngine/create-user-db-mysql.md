@@ -5,6 +5,9 @@
 mysql -u root -p
 
 CREATE USER 'me_monitor'@'10.10.10.50' IDENTIFIED BY 'REPLACE_WITH_STRONG_PASSWORD';
+
+ALTER USER 'me_monitor'@'%'
+IDENTIFIED WITH mysql_native_password BY 'YourStrongPassword@123';
 ```
 
 2. Cấp quyền monitoring
