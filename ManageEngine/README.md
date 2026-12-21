@@ -33,3 +33,8 @@ nohup sh startApplicationsManager.sh > /var/log/appmanager-start.log 2>&1 &
 ```
 http://SERVER_IP:9090
 ```
+
+5. Reset password admin
+```
+/opt/ManageEngine/AppManager16/working/bin# ./ResetAdminPassword.sh EhyOI6VWzxuVFk!
+```
