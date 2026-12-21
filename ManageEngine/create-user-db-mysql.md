@@ -11,9 +11,10 @@ CREATE USER 'me_monitor'@'10.10.10.50' IDENTIFIED BY 'REPLACE_WITH_STRONG_PASSWO
 ```
 GRANT PROCESS ON *.* TO 'me_monitor'@'10.10.10.50';
 GRANT REPLICATION CLIENT ON *.* TO 'me_monitor'@'10.10.10.50';
-GRANT SELECT ON performance_schema.* TO 'me_monitor'@'10.10.10.50';
+GRANT SELECT ON performance_schema.* TO 'me_monitor'@'10.10.10.50'; => bỏ không chạy
 GRANT SELECT ON information_schema.* TO 'me_monitor'@'10.10.10.50';
 GRANT SHOW DATABASES ON *.* TO 'me_monitor'@'10.10.10.50';
+FLUSH PRIVILEGES;
 ```
 
 Các quyền này hỗ trợ:
